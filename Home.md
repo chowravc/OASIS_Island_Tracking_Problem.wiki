@@ -1,5 +1,5 @@
 # Index
- (Papers to Read)[https://github.com/chowravc/OASIS_Island_Tracking_Problem/wiki/Papers]
+ [Papers to Read](https://github.com/chowravc/OASIS_Island_Tracking_Problem/wiki/Papers)
 
 # Task List
 1. Review literature
